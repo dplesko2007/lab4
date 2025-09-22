@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PleskoD_ISP-231", "PleskoD_ISP-231.csproj", "{6C14BD82-7E2D-4561-8BD2-897D1724F8C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C14BD82-7E2D-4561-8BD2-897D1724F8C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C14BD82-7E2D-4561-8BD2-897D1724F8C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C14BD82-7E2D-4561-8BD2-897D1724F8C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C14BD82-7E2D-4561-8BD2-897D1724F8C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F5A1A80-F6E8-4CA0-88CD-AC42FFC2B0CE}
+	EndGlobalSection
+EndGlobal
